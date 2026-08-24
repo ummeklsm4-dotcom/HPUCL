@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Apply Now | HPUCL</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <nav>
+
+            <div class="logo">
+
+                <img src="images/logo.png" alt="HPUCL Logo">
+
+                <div class="college-name">
+                    <strong>HASHMATH PASHA UNIQUE</strong>
+                    <span>COLLEGE OF LAW</span>
+                </div>
+
+            </div>
+
+
+            <ul>
+
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+
+                <li>
+                    <a href="about.html">About Us</a>
+                </li>
+
+                <li>
+                    <a href="programmes.html">Programmes</a>
+                </li>
+
+                <li>
+                    <a href="admissions.html">Admissions</a>
+                </li>
+
+                <li>
+                    <a href="contact.html">Contact</a>
+                </li>
+
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- APPLICATION FORM -->
+
+    <section class="section">
+
+        <div class="login-box">
+
+            <h1>Admission Application</h1>
+
+            <p>
+                Admissions Open – 2026–27
+            </p>
+
+            <p>
+                Please fill in your details below.
+                Our admission team will contact you.
+            </p>
+
+
+            <form>
+
+
+                <!-- NAME -->
+
+                <label for="name">
+                    Full Name
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    name="name"
+                    placeholder="Enter your full name"
+                    required
+                >
+
+
+                <!-- PHONE -->
+
+                <label for="phone">
+                    Phone Number
+                </label>
+
+                <input
+                    type="tel"
+                    id="phone"
+                    name="phone"
+                    placeholder="Enter your phone number"
+                    required
+                >
+
+
+                <!-- EMAIL -->
+
+                <label for="email">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="email"
+                    name="email"
+                    placeholder="Enter your email address"
+                    required
+                >
+
+
+                <!-- COURSE -->
+
+                <label for="course">
+                    Course Interested In
+                </label>
+
+                <select
+                    id="course"
+                    name="course"
+                    required
+                >
+
+                    <option value="">
+                        Select a course
+                    </option>
+
+                    <option value="BA LLB">
+                        5 Year Integrated B.A. LL.B.
+                    </option>
+
+                    <option value="BCom LLB">
+                        5 Year Integrated B.Com. LL.B.
+                    </option>
+
+                    <option value="LLB">
+                        3 Year LL.B.
+                    </option>
+
+                </select>
+
+
+                <!-- MESSAGE -->
+
+                <label for="message">
+                    Message
+                </label>
+
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="6"
+                    placeholder="Write your message or enquiry..."
+                ></textarea>
+
+
+                <!-- SUBMIT -->
+
+                <button
+                    type="submit"
+                    class="btn"
+                >
+                    Submit Application
+                </button>
+
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+            HASHMATH PASHA UNIQUE COLLEGE OF LAW
+        </h3>
+
+        <p>
+            Affiliated to Karnataka State Law University, Hubballi
+        </p>
+
+        <p>
+            Empowering Future Legal Professionals With Excellence
+            In Legal Education
+        </p>
+
+        <p>
+            © 2026 HPUCL. All Rights Reserved.
+        </p>
+
+    </footer>
+<script>
+
+    const form = document.querySelector("form");
+
+    form.addEventListener("submit", function(event) {
+
+        event.preventDefault();
+
+
+        const application = {
+
+            name: document.getElementById("name").value,
+
+            phone: document.getElementById("phone").value,
+
+            email: document.getElementById("email").value,
+
+            course: document.getElementById("course").value,
+
+            message: document.getElementById("message").value
+
+        };
+
+
+        let applications =
+            JSON.parse(localStorage.getItem("hpuclApplications")) || [];
+
+
+        applications.push(application);
+
+
+        localStorage.setItem(
+            "hpuclApplications",
+            JSON.stringify(applications)
+        );
+
+
+        alert(
+            "Thank you! Your admission application has been submitted successfully."
+        );
+
+
+        form.reset();
+
+    });
+
+</script>
+</body>
+</html>

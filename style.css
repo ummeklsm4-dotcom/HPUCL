@@ -1,0 +1,648 @@
+/* ================================
+   HPUCL - MAIN WEBSITE DESIGN
+   ================================ */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f7f4ee;
+    color: #252525;
+    line-height: 1.7;
+}
+
+
+/* ================= HEADER ================= */
+
+header {
+    background: #101c35;
+    color: white;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.18);
+}
+
+nav {
+    max-width: 1200px;
+    margin: auto;
+    min-height: 82px;
+    padding: 12px 25px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+
+/* ================= LOGO ================= */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 58px;
+    height: 58px;
+    object-fit: contain;
+}
+
+.college-name {
+    display: flex;
+    flex-direction: column;
+    line-height: 1.2;
+}
+
+.college-name strong {
+    font-size: 15px;
+    letter-spacing: 0.8px;
+}
+
+.college-name span {
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: #d7b46a;
+}
+
+
+/* ================= NAVIGATION ================= */
+
+nav ul {
+    list-style: none;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 500;
+
+    padding: 8px 0;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #d7b46a;
+}
+
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 80px 20px;
+
+    background:
+        linear-gradient(
+            rgba(8, 20, 43, 0.60),
+            rgba(8, 20, 43, 0.60)
+        ),
+        url("images/law-college.png");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    max-width: 900px;
+    color: white;
+}
+
+.college-tag {
+    display: inline-block;
+
+    padding: 8px 18px;
+    margin-bottom: 22px;
+
+    border: 1px solid #d7b46a;
+    border-radius: 30px;
+
+    color: #f0d58f;
+
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+}
+
+.hero h1 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: clamp(34px, 5.5vw, 64px);
+
+    line-height: 1.12;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 22px;
+
+    text-shadow: 0 3px 12px rgba(0, 0, 0, 0.35);
+}
+
+.hero-content > p:not(.college-tag):not(.affiliation) {
+    font-size: 23px;
+    color: #f0d58f;
+}
+
+.affiliation {
+    margin-top: 10px;
+    font-size: 15px;
+    opacity: 0.9;
+}
+
+
+/* ================= BUTTONS ================= */
+
+.hero-buttons {
+    margin-top: 32px;
+
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.hero-buttons .btn {
+    min-width: 175px;
+    padding: 14px 28px;
+    font-size: 15px;
+}
+
+.btn {
+    display: inline-block;
+
+    padding: 12px 25px;
+
+    background: #c39a4a;
+    color: white;
+
+    text-decoration: none;
+
+    border-radius: 5px;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    border: 1px solid #c39a4a;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #8f6d32;
+    border-color: #8f6d32;
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    background: transparent;
+    border-color: #d7b46a;
+    color: #f0d58f;
+}
+
+.btn-outline:hover {
+    background: #d7b46a;
+    color: #101c35;
+}
+
+
+/* ================= SECTIONS ================= */
+
+.section {
+    max-width: 1150px;
+    margin: auto;
+
+    padding: 85px 25px;
+}
+
+.section h1,
+.section h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #101c35;
+}
+
+.section h1 {
+    font-size: 42px;
+    margin-bottom: 20px;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    letter-spacing: 0.5px;
+}
+
+.section h3 {
+    color: #101c35;
+    margin-top: 18px;
+    margin-bottom: 8px;
+}
+
+.section p {
+    margin-bottom: 18px;
+}
+
+.section ul {
+    margin: 20px 0 20px 25px;
+}
+
+.section li {
+    margin-bottom: 12px;
+}
+
+
+/* ================= CARDS ================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+
+    padding: 33px;
+
+    border-radius: 14px;
+
+    border: 1px solid #e5dfd2;
+
+    box-shadow: 0 8px 25px rgba(20, 30, 50, 0.08);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+
+    box-shadow: 0 15px 35px rgba(20, 30, 50, 0.14);
+}
+
+.card h2 {
+    font-size: 25px;
+}
+
+.card h3 {
+    font-size: 19px;
+    line-height: 1.4;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #555;
+}
+
+
+/* ================= HIGHLIGHT ================= */
+
+.highlight {
+    padding: 80px 25px;
+
+    text-align: center;
+
+    background: #101c35;
+
+    color: white;
+}
+
+.highlight h2 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #f0d58f;
+
+    font-size: 35px;
+
+    margin-bottom: 18px;
+}
+
+.highlight p {
+    max-width: 800px;
+
+    margin: 0 auto 25px;
+
+    color: #e9e9e9;
+}
+
+
+/* ================= HOSTEL ================= */
+
+.hostel {
+    padding: 80px 25px;
+
+    text-align: center;
+
+    background: #eee6d5;
+
+    border-top: 1px solid #ded2bb;
+    border-bottom: 1px solid #ded2bb;
+}
+
+.hostel h2 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #101c35;
+
+    font-size: 35px;
+
+    margin-bottom: 15px;
+}
+
+.hostel p {
+    max-width: 750px;
+
+    margin: 0 auto 18px;
+
+    color: #444;
+}
+
+
+/* ================= FORM ================= */
+
+.login-box {
+    max-width: 720px;
+
+    margin: 70px auto;
+
+    padding: 45px;
+
+    background: white;
+
+    border-radius: 12px;
+
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.1);
+
+    border: 1px solid #e5dfd2;
+}
+
+.login-box h1 {
+    font-family: Georgia, "Times New Roman", serif;
+
+    color: #101c35;
+
+    text-align: center;
+
+    margin-bottom: 10px;
+}
+
+.login-box > p {
+    text-align: center;
+    color: #666;
+}
+
+.login-box label {
+    display: block;
+
+    margin-top: 18px;
+
+    font-weight: 600;
+
+    color: #101c35;
+}
+
+.login-box input,
+.login-box select,
+.login-box textarea {
+    width: 100%;
+
+    padding: 14px 15px;
+
+    margin-top: 7px;
+
+    border: 1px solid #ccc;
+
+    border-radius: 5px;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    background: white;
+
+    outline: none;
+}
+
+.login-box input:focus,
+.login-box select:focus,
+.login-box textarea:focus {
+    border-color: #b18a43;
+
+    box-shadow: 0 0 0 2px rgba(177, 138, 67, 0.12);
+}
+
+.login-box textarea {
+    min-height: 130px;
+
+    resize: vertical;
+}
+
+.login-box button {
+    width: 100%;
+
+    margin-top: 25px;
+
+    padding: 15px;
+
+    background: #b18a43;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 5px;
+
+    font-size: 16px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-box button:hover {
+    background: #8f6d32;
+}
+
+
+/* ================= CONTACT LINKS ================= */
+
+.card a:not(.btn) {
+    color: #8f6d32;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.card a:not(.btn):hover {
+    text-decoration: underline;
+}
+
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: #091226;
+
+    color: #cfd4df;
+
+    text-align: center;
+
+    padding: 45px 20px;
+}
+
+footer h3 {
+    color: white;
+
+    font-family: Georgia, "Times New Roman", serif;
+
+    margin-bottom: 12px;
+}
+
+footer p {
+    margin: 8px 0;
+
+    font-size: 14px;
+}
+
+
+/* ================= MOBILE ================= */
+
+@media (max-width: 900px) {
+
+    nav {
+        flex-direction: column;
+
+        padding: 18px;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+
+        gap: 12px 18px;
+    }
+
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero {
+        min-height: 580px;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    nav {
+        min-height: auto;
+    }
+
+    .logo {
+        justify-content: center;
+    }
+
+    .college-name strong {
+        font-size: 13px;
+    }
+
+    .college-name span {
+        font-size: 10px;
+    }
+
+    nav ul {
+        gap: 8px 14px;
+        justify-content: center;
+        width: 100%;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 560px;
+
+        padding: 60px 18px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-content > p:not(.college-tag):not(.affiliation) {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 55px 18px;
+    }
+
+    .section h1 {
+        font-size: 34px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        padding: 24px;
+    }
+
+    .highlight {
+        padding: 60px 20px;
+    }
+
+    .highlight h2 {
+        font-size: 29px;
+    }
+
+    .hostel {
+        padding: 60px 20px;
+    }
+
+    .hostel h2 {
+        font-size: 29px;
+    }
+
+    .login-box {
+        margin: 40px 18px;
+
+        padding: 25px 20px;
+    }
+
+}

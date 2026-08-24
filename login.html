@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login | HPUCL</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+
+    <header>
+        <nav>
+
+            <div class="logo">
+
+                <img src="images/logo.png" alt="HPUCL Logo">
+
+                <div class="college-name">
+                    <strong>HASHMATH PASHA UNIQUE</strong>
+                    <span>COLLEGE OF LAW</span>
+                </div>
+
+            </div>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="programmes.html">Programmes</a></li>
+                <li><a href="faculty.html">Faculty</a></li>
+                <li><a href="admissions.html">Admissions</a></li>
+                <li><a href="notices.html">Notices</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- LOGIN -->
+
+    <section class="section">
+
+        <div class="login-box">
+
+            <h1>Admin Login</h1>
+
+            <p>
+                Login to access the HPUCL admission dashboard.
+            </p>
+
+
+            <form id="loginForm">
+
+                <label for="username">
+                    Username
+                </label>
+
+                <input
+                    type="text"
+                    id="username"
+                    placeholder="Enter username"
+                    required
+                >
+
+
+                <label for="password">
+                    Password
+                </label>
+
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter password"
+                    required
+                >
+
+
+                <button type="submit">
+                    Login
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>
+            HASHMATH PASHA UNIQUE COLLEGE OF LAW
+        </h3>
+
+        <p>
+            Affiliated to Karnataka State Law University, Hubballi
+        </p>
+
+        <p>
+            © 2026 HPUCL. All Rights Reserved.
+        </p>
+
+    </footer>
+
+
+    <script>
+
+        document.getElementById("loginForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const username = document.getElementById("username").value;
+            const password = document.getElementById("password").value;
+
+            if (username === "admin" && password === "hpucl123") {
+
+                alert("Login successful!");
+
+                window.location.href = "dashboard.html";
+
+            } else {
+
+                alert("Incorrect username or password.");
+
+            }
+
+        });
+
+    </script>
+
+</body>
+</html>
